@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad – Secret Word</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:       #0f0f12;
+      --surface:  #18181f;
+      --border:   #2a2a35;
+      --accent:   #7c6dfa;
+      --accent2:  #b8aefd;
+      --text:     #e8e6f0;
+      --muted:    #8a87a0;
+      --radius:   12px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    /* ── Header ── */
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 1.5rem 2rem;
+      text-align: center;
+    }
+
+    .app-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.3rem 1rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    .dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+
+    h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      color: #fff;
+      line-height: 1.15;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 span {
+      color: var(--accent2);
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* ── Layout ── */
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 5rem;
+    }
+
+    /* ── Sections ── */
+    .section {
+      margin-bottom: 2.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem 2rem;
+    }
+
+    .section h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: #fff;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .section h2 .icon {
+      font-size: 1rem;
+      opacity: 0.7;
+    }
+
+    .section p, .section li {
+      color: #c4c1d8;
+      font-size: 0.925rem;
+    }
+
+    .section ul {
+      padding-left: 1.25rem;
+      margin-top: 0.5rem;
+    }
+
+    .section li {
+      margin-bottom: 0.4rem;
+    }
+
+    /* ── Highlight box ── */
+    .highlight {
+      background: rgba(124, 109, 250, 0.08);
+      border: 1px solid rgba(124, 109, 250, 0.25);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin-top: 1rem;
+      font-size: 0.875rem;
+      color: var(--accent2);
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    @media (max-width: 600px) {
+      .section { padding: 1.25rem 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="app-badge"><span class="dot"></span>Secret Word</div>
+  <h1>Política de <span>Privacidad</span></h1>
+  <p class="subtitle">Última actualización: junio de 2025</p>
+</header>
+
+<main>
+
+  <div class="section">
+    <h2><span class="icon">👋</span> Introducción</h2>
+    <p>
+      Esta política de privacidad describe cómo <strong>Cristian Pérez Segura</strong> («el desarrollador»)
+      gestiona la información en relación con la aplicación <strong>Secret Word</strong> («la app»),
+      disponible en Google Play Store. Al usar la app, aceptas los términos descritos aquí.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2><span class="icon">📋</span> Información que recopilamos</h2>
+    <p>La única información que recopilamos es:</p>
+    <ul>
+      <li><strong>Nombre de usuario:</strong> introducido voluntariamente por el usuario al configurar su perfil dentro de la app.</li>
+    </ul>
+    <div class="highlight">
+      No recopilamos nombre real, dirección de correo electrónico, contraseñas, ubicación, datos de pago
+      ni ningún otro dato personal identificable.
+    </div>
+  </div>
+
+  <div class="section">
+    <h2><span class="icon">🗄️</span> Cómo usamos y almacenamos los datos</h2>
+    <p>
+      El nombre de usuario se almacena en <strong>Firebase Realtime Database</strong>, un servicio
+      de Google LLC, con el único propósito de mostrar el nombre en la experiencia de juego.
+      No se usa para publicidad, análisis de comportamiento ni ningún otro fin.
+    </p>
+    <p style="margin-top:0.75rem;">
+      Firebase puede procesar datos en servidores ubicados fuera del país del usuario. Puedes consultar
+      la política de privacidad de Firebase en
+      <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener"
+         style="color:var(--accent2);">firebase.google.com/support/privacy</a>.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2><span class="icon">🤖</span> Inteligencia Artificial (Gemini)</h2>
+    <p>
+      Secret Word ofrece un modo de juego contra una IA basada en <strong>Gemini API</strong>,
+      un servicio de Google LLC. Cuando juegas en este modo, los datos propios de la partida
+      (palabras del juego, turnos y estado de la sesión) se envían a los servidores de Google
+      para generar las respuestas de la IA rival.
+    </p>
+    <div class="highlight">
+      No se envía a Gemini ningún dato personal: ni tu nombre de usuario ni ningún otro dato
+      identificable forma parte de las solicitudes enviadas a la API.
+    </div>
+    <p style="margin-top:0.75rem;">
+      Puedes consultar cómo Google gestiona los datos de la Gemini API en
+      <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener"
+         style="color:var(--accent2);">ai.google.dev/gemini-api/terms</a>.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2><span class="icon">🤝</span> Compartición de datos con terceros</h2>
+    <p>
+      No vendemos, alquilamos ni compartimos tu información con terceros, salvo con los siguientes
+      proveedores de infraestructura necesarios para el funcionamiento de la app:
+    </p>
+    <ul style="margin-top:0.75rem;">
+      <li><strong>Google / Firebase:</strong> almacenamiento del nombre de usuario en Firebase Realtime Database.</li>
+      <li><strong>Google / Gemini API:</strong> procesamiento del contexto de juego para el modo contra la IA (sin datos personales).</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2><span class="icon">👶</span> Privacidad infantil</h2>
+    <p>
+      Secret Word está dirigida a público general, incluyendo menores de edad. No recopilamos
+      a sabiendas ningún dato personal más allá del nombre de usuario. No se solicita información
+      sensible ni se realizan compras dentro de la app. Si eres padre o tutor y tienes alguna
+      preocupación sobre los datos de un menor, puedes contactarnos para solicitar la eliminación
+      del nombre de usuario asociado.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2><span class="icon">🔒</span> Seguridad</h2>
+    <p>
+      El acceso a Firebase Realtime Database está protegido mediante las reglas de seguridad de Firebase.
+      Aunque ningún sistema es 100% seguro, tomamos medidas razonables para proteger la información
+      almacenada.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2><span class="icon">🗑️</span> Eliminación de datos</h2>
+    <p>
+      Puedes solicitar la eliminación de tu nombre de usuario en cualquier momento desinstalando la app.
+      Si deseas que los datos sean eliminados de Firebase de forma explícita, puedes contactar al
+      desarrollador a través de la página de la app en Google Play Store.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2><span class="icon">📝</span> Cambios en esta política</h2>
+    <p>
+      Esta política puede actualizarse ocasionalmente. Cualquier cambio relevante se reflejará en esta
+      página con una nueva fecha de actualización. Te recomendamos revisarla periódicamente.
+    </p>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2025 Cristian Pérez Segura · Secret Word · Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
